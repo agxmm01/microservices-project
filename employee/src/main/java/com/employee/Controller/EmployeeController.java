@@ -92,6 +92,15 @@ public class EmployeeController {
     }
 
 
+    /**
+     * Author : Agampal Singh
+     * <p> Action : Gets an Employee based on employee code and company name from the database. </p>
+     * Accepts employee code and company name from request parameters and then returns the ResponseEntity.
+     * @param empCode employee code to be searched.
+     * @param companyName company name to be searched.
+     * @return Response entity of type EmployeeDTO with status 200 if found else throws ResourceNotFoundException.
+     */
+
     @GetMapping("/get-staff-code")
     public ResponseEntity<EmployeeDTO> getEmployeeByEmpCodeAndCompanyName(@RequestParam (required = false)String empCode,
                                                                           @RequestParam (required = false)String companyName) {
