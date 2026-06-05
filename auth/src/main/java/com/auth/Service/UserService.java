@@ -35,8 +35,9 @@ public class UserService {
     }
 
     /**
-     * Authenticate user and generate JWT token.
-     *
+     * Author : Agampal Singh
+     * <p> Action : Authenticate user and generate JWT token. </p>
+     * <p> This function authenticates the user by checking the username and password. If authentication is successful, it generates a JWT token and returns it in the response. </p>
      * @param authRequest AuthRequest containing username and password
      * @return AuthResponse containing JWT token and email
      * @throws RuntimeException if user not found or password is incorrect
@@ -68,9 +69,12 @@ public class UserService {
     }
 
     /**
-     * Convert UserEntity to UserDto.
-     * 
-     * @param savedUser The user entity to convert
+     * Author : Agampal Singh
+     * <p> Action : Get user details by username. </p>
+     * <p> This function retrieves user details based on the provided username. If the user is not found, it throws a RuntimeException. </p>
+     * @param userName The username of the user to retrieve
+     * @return UserDto containing user details
+     * @throws RuntimeException if user not found
      * @return UserDto object
      */
     private UserDto convertToDto(UserEntity savedUser) {

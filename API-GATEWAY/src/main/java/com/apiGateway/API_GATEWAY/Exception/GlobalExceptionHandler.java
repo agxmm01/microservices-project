@@ -1,8 +1,6 @@
 package com.apiGateway.API_GATEWAY.Exception;
 
-import com.apiGateway.API_GATEWAY.Exception.BadRequestException;
 
-import com.apiGateway.API_GATEWAY.Exception.ErrorResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
